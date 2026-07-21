@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/fontawsome/fontawesome-free-6.7.2-web/css/all.min.css">
+   <link rel="stylesheet" href="./public/build/tailwind.css">
+    <title>RafCart Landing Page</title>
+</head>
+<body>
+<main>
+   <!--start-header-->
+   <header>
+    <!--topbar-->
+    <nav class="bg-gray-800 w-full shadow-sm flex gap-x-4 items-center justify-between p-4">
+    <!--start-topbar-left-->
+    <div class="container w-1/2 flex items-center justify-between gap-1">
+        <div class=" flex flex-1 gap-8 items-center justify-between py-2 px-3  w-1/2 md:w-2/3 lg:w-full">
+            <a href="#" class="text-[#9cc8f5] flex gap-x-3 cursor-pointer hover:text-white truncate transition ">
+                <span>
+                    <i class="fa-solid fa-caret-left"></i>
+                </span>
+                <span class="block truncate w-full text-ellipsis whitespace-nowrap ">
+                     RafCart - Multipurpose E-Commerce Bootstrap5 HTML Template 
+                </span>
+            </a>
+            <!--start-screens-icons-->
+            <div class="flex items-baseline gap-3 ">
+                 <a href="#"  class="text-gray-400 hover:text-white  transition">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-5">
+                    <path d="M10.5 18.75a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z" />
+                    <path fill-rule="evenodd" d="M8.625.75A3.375 3.375 0 0 0 5.25 4.125v15.75a3.375 3.375 0 0 0 3.375 3.375h6.75a3.375 3.375 0 0 0 3.375-3.375V4.125A3.375 3.375 0 0 0 15.375.75h-6.75ZM7.5 4.125C7.5 3.504 8.004 3 8.625 3H9.75v.375c0 .621.504 1.125 1.125 1.125h2.25c.621 0 1.125-.504 1.125-1.125V3h1.125c.621 0 1.125.504 1.125 1.125v15.75c0 .621-.504 1.125-1.125 1.125h-6.75A1.125 1.125 0 0 1 7.5 19.875V4.125Z" clip-rule="evenodd" />
+                </svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white flex transition">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-5">
+                    <path d="M10.5 18a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z" />
+                    <path fill-rule="evenodd" d="M7.125 1.5A3.375 3.375 0 0 0 3.75 4.875v14.25A3.375 3.375 0 0 0 7.125 22.5h9.75a3.375 3.375 0 0 0 3.375-3.375V4.875A3.375 3.375 0 0 0 16.875 1.5h-9.75ZM6 4.875c0-.621.504-1.125 1.125-1.125h9.75c.621 0 1.125.504 1.125 1.125v14.25c0 .621-.504 1.125-1.125 1.125h-9.75A1.125 1.125 0 0 1 6 19.125V4.875Z" clip-rule="evenodd" />
+                </svg>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white flex  transition ">
+                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-5">
+                    <path fill-rule="evenodd" d="M2.25 5.25a3 3 0 0 1 3-3h13.5a3 3 0 0 1 3 3V15a3 3 0 0 1-3 3h-3v.257c0 .597.237 1.17.659 1.591l.621.622a.75.75 0 0 1-.53 1.28h-9a.75.75 0 0 1-.53-1.28l.621-.622a2.25 2.25 0 0 0 .659-1.59V18h-3a3 3 0 0 1-3-3V5.25Zm1.5 0v7.5a1.5 1.5 0 0 0 1.5 1.5h13.5a1.5 1.5 0 0 0 1.5-1.5v-7.5a1.5 1.5 0 0 0-1.5-1.5H5.25a1.5 1.5 0 0 0-1.5 1.5Z" clip-rule="evenodd" />
+                </svg>
+            </a>
+            </div>
+          <!--end-screen-icons-->  
+        </div>
+        
+    </div>
+    <!--end-topbar-left-->
+    <!--start-topbar-right-->
+    <div class="w-1/2 flex items-center justify-end gap-3 text-gray-400 ">
+        <!--addcart-btn-->
+        <a href="#" class=" w-[90px] h-[48px] lg:w-[230px] flex items-center justify-center bg-green-500 hover:bg-green-600 transition text-white text-center rounded">
+            <span>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                </svg>
+            </span>
+            <span class="hidden lg:flex items-center justify-center text-center capitalize py-4 px-4">add to cart</span>
+        </a>
+        <!--end-addcart-btn-->
+        <!--download-btn-->
+        <a href="#" class=" w-[220px] h-[48px] text-sm bg-white hover:bg-blue-500 hover:text-white transition text-gray-400  text-center rounded hidden lg:flex lg:items-center lg:justify-center">
+            <span class="capitalize">get unlimited download</span>
+        </a>
+        <!--end-download-btn-->
+        <!--member-btn-->
+        <a href="#" class=" bg-white text-blue-500 py-3 px-4 text-center rounded hidden hover:bg-blue-500 hover:text-white md:block lg:hidden">
+            <img src="../src/img/svg-icon/Mi_home_-_xiaomi_smart_life_logo.webp" alt="logo" class="rounded size-6 hover:text-white  transition" loading="lazy">
+        </a>
+        <!--end-member-btn-->
+        <!--cart-icon-->
+        <a href="#" class="block py-4 px-2  text-gray-400 hover:text-white  transition">
+            <span>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 ">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                </svg>
+            </span>
+        </a>
+        <!--end-cart-icon-->
+        <!--arrow-top-->
+        <a href="#" class="border block py-4 px-2 border-gray-400 text-gray-400 hover:text-white  transition">
+            <span>
+                <i class="fa-solid fa-caret-up"></i>
+            </span>
+        </a>
+        <!--end-errow-top-->
+    </div>
+    <!--end-topbar-right-->
+    </nav>
+    <!--end-top-bar-->
+    <!--start-banner-->
+    <section class="bg-[rgb(240,224,237)]  p-4">
+        <!--menu-nav-->
+        <nav class="container flex items-center justify-between mt-5">
+            <!--logo-->
+            <div>
+                 <a href="#">
+                <img src="../src/img/logo/logo.svg" alt="logo" class="w-32" loading="lazy">
+            </a>
+            </div> 
+            <!--end-logo-->
+            <!--menu-->
+            <div class="flex items-center justify-between space-x-7 capitalize">
+                <a href="#" class="border border-red-400  text-lg py-2 px-3 lg:hidden" >
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+                <a href="#" class="hidden text-gray-900 text-lg font-bold lg:flex">
+                    demo
+                </a>
+                <a href="#" class="hidden text-gray-900 text-lg font-bold lg:flex">
+                    features
+                </a>
+            </div> 
+            <!--end-menu-->
+        </nav>
+        <!--end-menu-nav-->
+        <!--slid-banner-->
+        <div class="container p-3 grid grid-cols-1 items-center justify-between lg:grid-cols-2 mt-[80px]">
+            <!--banner-content-->
+            <div class="flex flex-col items-center justify-center gap-3">
+                <div class="text-2xl font-bold min-w-[200px] text-gray-900 ">
+                    <h3>RAFCART - Multipurpose eCommerce HTML Template</h3>
+                </div>
+                <div class="text-gray-400 text-lg ">
+                    <p>We made like real application. We did not use unwanted pages. It will not make you confused.</p>
+                </div>
+                <div class="flex justify-start w-full">
+                    <a href="#" class=" flex items-center justify-center gap-2 border bg-red-500 py-3 px-7 uppercase rounded text-white">
+                        <span>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                            </svg>
+                        </span>
+                        <span>demo</span>
+                    </a>
+                </div>
+            </div>
+            <!--end-banner-content-->
+            <!--banner-img-->
+            <div class="flex justify-end mt-4">
+                <img src="../src/img/photo/landing.png" alt="inner-page" width="450px" height="450px" loading="lazy">
+            </div>
+            <!--end-banner-img-->
+        </div>
+        <!--end-slid-banner-->
+    </section>
+    <!--end-banner-->
+   </header>
+   <!--end-header-->
+   <!--pages-section-->
+   <section class="container flex flex-col items-center justify-center gap-5 mt-5">
+    <!--heading-pages-->
+    <div>
+         <h3 class="text-2xl text-gray-950 font-bold text-center leading-loose ">
+            <span class="text-red-600">+3</span>
+            stunning home pages with
+            <span class="text-red-600">+34</span>
+            <br>inner pages
+         </h3>
+    </div>
+    <!--end-heading-pages-->
+    <!--pages-menu-->
+    <div class="mt-7 p-4 flex items-center justify-center w-full gap-4 ">
+        <a href="#" class="menu-btn  bg-red-500 text-white  sm:px-3 cursor-pointer">all</a>
+        <a href="#" class="menu-btn whitespace-nowrap hover:bg-red-500 hover:text-white transition ">home pages</a>
+        <a href="#" class="menu-btn whitespace-nowrap  hover:bg-red-500 hover:text-white transition">my account</a>
+        <a href="#" class="menu-btn  hover:bg-red-500 hover:text-white transition ">shop</a>
+        <a href="#" class="menu-btn  hover:bg-red-500 hover:text-white transition ">others</a>
+    </div>
+    <!--end-pages-menu-->
+    <!--pages-grid-->
+     <div class="mt-7 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <!--item1-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full max-w-md h-44 p-2 " >
+                <img src="../src/img/photo/index1.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>home one</h3>
+            </div>
+        </div> 
+        <!--end-item1-->
+        <!--item2-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/index2.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>home two</h3>
+            </div>
+        </div> 
+        <!--end-item2-->
+           <!--item3-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/about-us.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>about us</h3>
+            </div>
+        </div> 
+        <!--end-item3-->
+           <!--item4-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/index3.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>home three</h3>
+            </div>
+        </div> 
+        <!--end-item4-->
+           <!--item5-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/contact-us.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>contact us</h3>
+            </div>
+        </div> 
+        <!--end-item5-->
+           <!--item6-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/login.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>login page</h3>
+            </div>
+        </div> 
+        <!--end-item6-->
+           <!--item7-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/product-view.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>product view</h3>
+            </div>
+        </div> 
+        <!--end-item7-->
+           <!--item8-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/shop-grid.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>shop grid</h3>
+            </div>
+        </div> 
+        <!--end-item8-->
+           <!--item9-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/shop-grid-2.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>shop grid 2 </h3>
+            </div>
+        </div> 
+        <!--end-item9-->
+           <!--item10-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/shop-list.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>shop list</h3>
+            </div>
+        </div> 
+        <!--end-item10-->
+           <!--item11-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/shopping-cart.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>shopping cart</h3>
+            </div>
+        </div> 
+        <!--end-item11-->
+           <!--item12-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account (1).png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>my account</h3>
+            </div>
+        </div> 
+        <!--end-item12-->
+           <!--item13-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/login (1).png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>login page</h3>
+            </div>
+        </div> 
+        <!--end-item13-->
+           <!--item14-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/checkout.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>checkout page</h3>
+            </div>
+        </div> 
+        <!--end-item14-->
+           <!--item15-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-manage-address.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>manage address</h3>
+            </div>
+        </div> 
+        <!--end-item15-->
+           <!--item16-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-my-reviews.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>my reviews</h3>
+            </div>
+        </div> 
+        <!--end-item16-->
+           <!--item17-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-edit-payment-method.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>edit payment method</h3>
+            </div>
+        </div> 
+        <!--end-item17-->
+           <!--item18-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-change-password.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>change password</h3>
+            </div>
+        </div> 
+        <!--end-item18-->
+           <!--item19-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-cancel-details.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>cancel details</h3>
+            </div>
+        </div> 
+        <!--end-item19-->
+           <!--item20-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-order-cancel.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>order cancel</h3>
+            </div>
+        </div> 
+        <!--end-item20-->
+           <!--item21-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-order-details.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>order details</h3>
+            </div>
+        </div> 
+        <!--end-item21-->
+           <!--item22-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-order-history.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>order history</h3>
+            </div>
+        </div> 
+        <!--end-item22-->
+           <!--item23-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-payment-methods.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>payment method</h3>
+            </div>
+        </div> 
+        <!--end-item23-->
+           <!--item24-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-profile-info.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>profile info</h3>
+            </div>
+        </div> 
+        <!--end-item24-->
+           <!--item25-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-return-details.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>return details</h3>
+            </div>
+        </div> 
+        <!--end-item25-->
+           <!--item26-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-return-order.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>return order</h3>
+            </div>
+        </div> 
+        <!--end-item26-->
+        <!--item27-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/account-review-details.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>review details</h3>
+            </div>
+        </div> 
+        <!--end-item27-->
+           <!--item28-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/forgot-password.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-6">
+                <h3>forgot password</h3>
+            </div>
+        </div> 
+        <!--end-item28-->
+           <!--item29-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/order-completed.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>order complete</h3>
+            </div>
+        </div> 
+        <!--end-item29-->
+           <!--item30-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/payment.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>payment page</h3>
+            </div>
+        </div> 
+        <!--end-item30-->
+           <!--item31-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/privacy-policy.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>privacy policy</h3>
+            </div>
+        </div> 
+        <!--end-item31-->
+           <!--item32-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/terms-condition.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>terms & condition</h3>
+            </div>
+        </div> 
+        <!--end-item32-->
+           <!--item33-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/track-order.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>track order</h3>
+            </div>
+        </div> 
+        <!--end-item33-->
+           <!--item34-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/wish-list.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>wish list</h3>
+            </div>
+        </div> 
+        <!--end-item34-->
+           <!--item35-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/faq.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>FAQ page</h3>
+            </div>
+        </div> 
+        <!--end-item35-->
+           <!--item36-->
+        <div class=" shadow-lg rounded overflow-hidden">
+            <div class="relative group w-full h-44 p-2" >
+                <img src="../src/img/photo/404.png" alt="inner-page" class="w-full h-full object-cover" loading="lazy">
+                <div  class="absolute inset-0 bg-opacity-0 bg-gray-700 group-hover:bg-opacity-50  transition flex items-center justify-center cursor-pointer">
+                    <a href="#" class="opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-magnifying-glass-plus fa-flip-horizontal text-2xl" style="color: #fffafa;"></i>
+                    </a>
+                </div>       
+            </div>
+            <div class="text-gray-900 text-xl font-bold text-center capitalize mt-4">
+                <h3>404 page</h3>
+            </div>
+        </div> 
+        <!--end-item36-->
+     </div>
+    <!--end-pages-grid-->
+   
+
+   </section>
+   <!--end-pages-section-->
+   <!--features-->
+   <section class="mt-6 container p-3">
+    <h3 class="text-gray-950 text-2xl text-center capitalize py-9 font-bold">our them features</h3>
+    <!--features-grid-->
+    <div class="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 items-center justify-center mt-6">
+        <!--card1-->
+        <div class="shadow-lg rounded-lg flex flex-col items-center justify-center p-3 gap-3">
+            <!--features-img-->
+            <div>
+                <img src="../src/img/svg-icon/bootstrap.svg" alt="bootstrap" loading="lazy">
+            </div>
+            <!--end-features-img-->
+            <!--features-content-->
+            <div>
+                <h3 class="text-gray-950 font-bold text-xl text-center capitalize">latest Bootstrap5</h3>
+                <p class="text-gray-500 text-md items-center text-pretty text-center leading-loose">Bootstrap 5.0 World popular framework with a fully responsive and mobile-first design.</p>
+            </div>
+            <!--end-features-content-->
+        </div>
+        <!--end-card1-->
+         <!--card2-->
+        <div class="shadow-lg rounded-lg flex flex-col items-center justify-center p-3 gap-3">
+            <!--features-img-->
+            <div>
+                <img src="../src/img/svg-icon/mobile-view.png" width="60px" height="60px" alt="bootstrap" loading="lazy">
+            </div>
+            <!--end-features-img-->
+            <!--features-content-->
+            <div>
+                <h3 class="text-gray-950 font-bold text-xl text-center capitalize">mobile responsive</h3>
+                <p class="text-gray-500 text-md items-center text-pretty text-center leading-loose">Many people will be accessing the website from their phone, so we made responsive designs.</p>
+            </div>
+            <!--end-features-content-->
+        </div>
+        <!--end-card2-->
+         <!--card3-->
+        <div class="shadow-lg rounded-lg flex flex-col items-center justify-center p-3 gap-3">
+            <!--features-img-->
+            <div>
+                <img src="../src/img/svg-icon/customize.svg" alt="bootstrap" loading="lazy">
+            </div>
+            <!--end-features-img-->
+            <!--features-content-->
+            <div>
+                <h3 class="text-gray-950 font-bold text-xl text-center capitalize">easy to customize</h3>
+                <p class="text-gray-500 text-md items-center text-pretty text-center leading-loose">Clean Documentation with well intended and commented. So you can easily customize.</p>
+            </div>
+            <!--end-features-content-->
+        </div>
+        <!--end-card3-->
+          <!--card4-->
+        <div class="shadow-lg rounded-lg flex flex-col items-center justify-center p-3 gap-3">
+            <!--features-img-->
+            <div>
+                <img src="../src/img/svg-icon/layout.svg" alt="bootstrap" loading="lazy">
+            </div>
+            <!--end-features-img-->
+            <!--features-content-->
+            <div>
+                <h3 class="text-gray-950 font-bold text-xl text-center capitalize">Stunning Layouts</h3>
+                <p class="text-gray-500 text-md items-center text-pretty text-center leading-loose">RAFCART comes with all modern design & layout. You can easily control all the design.</p>
+            </div>
+            <!--end-features-content-->
+        </div>
+        <!--end-card4-->
+           <!--card5-->
+        <div class="shadow-lg rounded-lg flex flex-col items-center justify-center p-3 gap-3">
+            <!--features-img-->
+            <div>
+                <img src="../src/img/svg-icon/like.svg" alt="bootstrap" loading="lazy">
+            </div>
+            <!--end-features-img-->
+            <!--features-content-->
+            <div>
+                <h3 class="text-gray-950 font-bold text-xl text-center capitalize">Well Documentation</h3>
+                <p class="text-gray-500 text-md items-center text-pretty text-center leading-loose">Carefully created and easy to follow user guide included. Full clear hilighted code.</p>
+            </div>
+            <!--end-features-content-->
+        </div>
+        <!--end-card5-->
+        <!--card6-->
+        <div class="shadow-lg rounded-lg flex flex-col items-center justify-center p-3 gap-3">
+            <!--features-img-->
+            <div>
+                <img src="../src/img/svg-icon/browser.svg" alt="bootstrap" loading="lazy">
+            </div>
+            <!--end-features-img-->
+            <!--features-content-->
+            <div>
+                <h3 class="text-gray-950 font-bold text-xl text-center capitalize">Browser Compatibility</h3>
+                <p class="text-gray-500 text-md items-center text-pretty text-center leading-loose">All browsers tested. Including, opera, ie, Moz, and chrome. We believe to make beautiful.</p>
+            </div>
+            <!--end-features-content-->
+        </div>
+        <!--end-card6-->
+         <!--card7-->
+        <div class="shadow-lg rounded-lg flex flex-col items-center justify-center p-3 gap-3">
+            <!--features-img-->
+            <div>
+                <img src="../src/img/svg-icon/lineicon.svg" alt="bootstrap" loading="lazy">
+            </div>
+            <!--end-features-img-->
+            <!--features-content-->
+            <div>
+                <h3 class="text-gray-950 font-bold text-xl text-center capitalize">line awesome Icon</h3>
+                <p class="text-gray-500 text-md items-center text-pretty text-center leading-loose">Line Awesome is a free, icon based outline font created as an alternative to Font Awesome</p>
+            </div>
+            <!--end-features-content-->
+        </div>
+        <!--end-card7-->
+        <!--card8-->
+        <div class="shadow-lg rounded-lg flex flex-col items-center justify-center p-3 gap-3">
+            <!--features-img-->
+            <div>
+                <img src="../src/img/svg-icon/service.svg" alt="bootstrap" loading="lazy">
+            </div>
+            <!--end-features-img-->
+            <!--features-content-->
+            <div>
+                <h3 class="text-gray-950 font-bold text-xl text-center capitalize">24 Hour Support</h3>
+                <p class="text-gray-500 text-md items-center text-pretty text-center leading-loose">Our friendly & professional support team is there for you. Message us any time for query.</p>
+            </div>
+            <!--end-features-content-->
+        </div>
+        <!--end-card8-->       
+    </div>
+    <!--end-features-grid-->
+   </section>
+   <!--end-features-->
+   <!--footer--> 
+   <footer class="bg-[rgb(255,235,238)] mt-4 py-12">
+    <div class="container px-2 py-4 flex flex-col items-center justify-center">
+        <div class="mt-3">
+            <img src="../src/img/logo/logo.svg" alt="logo" loading="lazy">
+        </div>
+        <div class="mt-5">
+            <p class="text-center text-gray-700 text-lg font-thin">© 2021 RAFCART By Programming Kit. All Rights Reserved.</p>
+        </div>
+    </div>
+   </footer>
+   <!--end-footer-->
+    <!--support-->
+    <div>
+        <a href="#" class="fixed right-0 bottom-0 rounded-full overflow-hidden ">
+            <img src="../src/img/photo/f1fe47b4080390d4a0761ac3f1bf702c.png" width="60px" height="60px" alt="support" loading="lazy">
+        </a>
+    </div>
+    <!--end-support-->
+   
+</main>
+</body>
+</html>

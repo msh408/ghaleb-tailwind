@@ -1,0 +1,97 @@
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-Black.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-Black.ttf')   format('truetype');
+          font-weight: 900;
+         font-style: normal;
+         font-display: swap;
+
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-Bold.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-Bold.ttf')   format('truetype');
+          font-weight: 700;
+          font-style:normal;
+          font-display: swap;
+
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-BlackItalic.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-BlackItalic.ttf')   format('truetype');
+         font-weight: 900;
+         font-style: italic;
+         font-display: swap;
+
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-BoldItalic.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-BoldItalic.ttf')   format('truetype');
+          font-weight: 700;
+          font-style: italic;
+          font-display: swap;
+
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-ExtraBold.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-ExtraBold.ttf')   format('truetype');
+          font-weight: 800;
+          font-style:normal;
+          font-display: swap;
+
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-ExtraBoldItalic.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-ExtraBoldItalic.ttf')   format('truetype');
+          font-weight: 800;
+          font-style:normal;
+          font-display: swap;
+
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-Italic.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-Italic.ttf')   format('truetype');
+          font-weight: 300;
+          font-style: italic;
+          font-display: swap;
+
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-Regular.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-Regular.ttf')   format('truetype');
+          font-weight:400;
+            font-style:normal;
+            font-display: swap;
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-SemiBold.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-SemiBold.ttf')   format('truetype');
+          font-weight: 600;
+          font-style:normal; 
+          font-display: swap;
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-Thin.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-Thin.ttf')   format('truetype');
+         font-weight: 100;
+         font-style: normal;
+         font-display: swap;
+
+}
+@font-face {
+    font-family:'poppins' ;
+    src: url('/src/font/poppins/Poppins-ThinItalic.woff2') format('woff2'),
+         url('/src/font/poppins/Poppins-ThinItalic.ttf')   format('truetype');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+    
+}

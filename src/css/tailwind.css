@@ -1,0 +1,14 @@
+@import url('./font.css');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+@layer components{
+    .menu-btn{
+        @apply py-2 px-2 border font-bold border-red-500 bg-white text-gray-900 rounded text-center capitalize ;
+    }
+
+}
